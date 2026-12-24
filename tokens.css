@@ -1,10 +1,5 @@
-/* ==========================================================================
-   Reqo X Design Tokens — Master Edition
-   Apple Minimalism x Electric Blue x Swiss Editorial Grid
-   ========================================================================== */
-
+/* Reqo X Design Tokens — Apple Minimalism x Electric Blue x Swiss Grid */
 :root {
-  /* Color Palette */
   --color-white: #FFFFFF;
   --color-porcelain: #FBFBFD;
   --color-surface-subtle: #F3F4F8;
@@ -16,25 +11,22 @@
   --color-electric-hover: #003BD4;
   --color-electric-active: #0030B0;
   --color-on-electric: #FFFFFF;
-  --color-on-electric-muted: rgba(255, 255, 255, 0.80);
+  --color-on-electric-muted: rgba(255, 255, 255, 0.82);
 
-  /* Hairlines & Translucent Materiality */
   --border-hairline: rgba(10, 10, 12, 0.08);
   --border-hairline-strong: rgba(10, 10, 12, 0.16);
   --border-hairline-dark: rgba(255, 255, 255, 0.14);
   --border-hairline-dark-strong: rgba(255, 255, 255, 0.28);
-  --border-on-electric: rgba(255, 255, 255, 0.22);
-  --glass-bg: rgba(251, 251, 253, 0.82);
-  --glass-bg-solid: rgba(255, 255, 255, 0.97);
+  --border-on-electric: rgba(255, 255, 255, 0.24);
+  --glass-bg: rgba(251, 251, 253, 0.84);
+  --glass-bg-solid: rgba(255, 255, 255, 0.98);
 
-  /* Typography — SF Pro on Apple, Inter on Android/Windows */
   --font-display: "SF Pro Display", -apple-system, BlinkMacSystemFont, "Inter", "Helvetica Neue", sans-serif;
   --font-body: "SF Pro Text", -apple-system, BlinkMacSystemFont, "Inter", "Helvetica Neue", sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 
-  /* Fluid Editorial Scale */
   --text-hero: clamp(3.15rem, 7.8vw, 6.5rem);
-  --text-statement: clamp(1.8rem, 4.1vw, 3.4rem);
+  --text-statement: clamp(1.78rem, 4.05vw, 3.4rem);
   --text-section: clamp(2rem, 3.8vw, 3.15rem);
   --text-title: clamp(1.2rem, 1.85vw, 1.6rem);
   --text-lead: clamp(1.0625rem, 1.35vw, 1.25rem);
@@ -42,18 +34,15 @@
   --text-small: 0.875rem;
   --text-mono: 0.75rem;
 
-  /* Spatial Rhythm (Ma) */
   --nav-height: 52px;
   --container-max: 1320px;
   --gutter: clamp(1.25rem, 4vw, 3.5rem);
   --grid-gap: clamp(1rem, 2.2vw, 2.25rem);
-  --section-space: clamp(5.25rem, 11vw, 10.75rem);
+  --section-space: clamp(5rem, 11vw, 10.75rem);
 
-  /* Radii */
   --radius-pill: 9999px;
   --radius-sm: 6px;
 
-  /* Apple-Grade Physics Curves */
   --ease-apple: cubic-bezier(0.16, 1, 0.3, 1);
   --dur-fast: 180ms;
   --dur-base: 320ms;

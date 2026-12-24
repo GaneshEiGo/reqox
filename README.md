@@ -1,14 +1,15 @@
-# Reqo X — Master Website Pack
+# Reqo X — Self-Contained Master Website Pack
 
-Zero-dependency, flat-root static HTML5, CSS3, and ES6 website for **Reqo X**, built for glitch-free upload on both mobile and desktop to GitHub Pages (`https://ganesheigo.github.io/reqox/`).
+Unbreakable, zero-dependency static HTML5/CSS3/ES6 website for **Reqo X** (`https://ganesheigo.github.io/reqox/`).
 
-## Files (All in Root — Zero Subfolders)
-- `index.html`, `privacy.html`, `terms.html`, `404.html`
-- `tokens.css`, `main.css`, `app.js`
+Every HTML page (`index.html`, `privacy.html`, `terms.html`, `404.html`) inlines its complete CSS tokens, responsive layout, `RX` SVG monogram, and interactive JavaScript—so every feature works 100% even if uploaded from mobile Chrome with flattened folders or skipped `.js` files.
+
+## Files Included (15 Files, Zero Subfolders)
+- `index.html`, `privacy.html`, `terms.html`, `404.html` (100% self-contained)
+- `tokens.css`, `main.css`, `app.js` (clean standalone source copies)
 - `logo-rx.svg`, `favicon.svg`, `og-preview.svg`
-- `site.webmanifest`, `robots.txt`, `sitemap.xml`, `README.md`
+- `site.webmanifest`, `robots.txt`, `sitemap.xml`, `README.md`, `.nojekyll`
 
-## Deployment
-1. Unzip `reqox-site-pack-master.zip`.
-2. In your `GaneshEiGo/reqox` repository, upload all 14 files directly to the root of `main` and commit.
-3. Open `https://ganesheigo.github.io/reqox/` after ~60 seconds.
+## 2-Step Upload
+1. Unzip `reqox-site-pack-ultimate.zip` and upload `index.html`, `privacy.html`, `terms.html`, `404.html` (and the remaining files) to the root of `GaneshEiGo/reqox` on `main`, then commit.
+2. Wait ~30 seconds and refresh `https://ganesheigo.github.io/reqox/`.
