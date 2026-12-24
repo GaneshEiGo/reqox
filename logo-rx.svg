@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 24" width="40" height="24" fill="none" aria-hidden="true">
+  <!-- R: Swiss geometric stem, bowl, and calibrated leg -->
+  <path d="M3 20V4H11.2C14.1 4 16 5.8 16 8.5C16 11.2 14.1 13 11.2 13H3" stroke="#0A0A0C" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M10.8 13L16.2 20" stroke="#0A0A0C" stroke-width="2.2" stroke-linecap="square"/>
+  <!-- X: Optical Black primary stroke + single Electric Blue focal stroke -->
+  <path d="M23 4L36.5 20" stroke="#0A0A0C" stroke-width="2.2" stroke-linecap="square"/>
+  <path d="M36.5 4L23 20" stroke="#0047FF" stroke-width="2.4" stroke-linecap="square"/>
+</svg>
