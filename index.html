@@ -12,6 +12,11 @@
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="manifest" href="site.webmanifest">
 
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
   <!-- Open Graph / Social -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Reqo X">
@@ -26,7 +31,7 @@
   <meta name="twitter:description" content="High-precision AI systems built for autonomous execution and zero-error reliability.">
   <meta name="twitter:image" content="https://ganesheigo.github.io/reqox/og-preview.svg">
 
-  <!-- Stylesheets -->
+  <!-- Stylesheets (Flat-Root Paths) -->
   <link rel="stylesheet" href="tokens.css">
   <link rel="stylesheet" href="main.css">
 
@@ -40,7 +45,7 @@
     "email": "hello@reqox.ai",
     "description": "High-precision AI systems built for autonomous execution and zero-error reliability.",
     "sameAs": [
-      "https://github.com/reqox"
+      "https://github.com/GaneshEiGo/reqox"
     ]
   }
   </script>
@@ -51,7 +56,12 @@
   <header class="topbar" role="banner">
     <div class="container topbar-inner">
       <a class="brand" href="index.html" aria-label="Reqo X Home">
-        <img class="brand-mark" src="logo-rx.svg" alt="" width="34" height="20">
+        <svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 42 24" width="34" height="20" fill="none" aria-hidden="true">
+          <path d="M3 20V4H11.6C14.7 4 16.6 5.9 16.6 8.6C16.6 11.3 14.7 13.1 11.6 13.1H3" stroke="#0A0A0C" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter"/>
+          <path d="M11.2 13.1L16.8 20" stroke="#0A0A0C" stroke-width="2.2" stroke-linecap="square"/>
+          <path d="M24 4L38 20" stroke="#0A0A0C" stroke-width="2.2" stroke-linecap="square"/>
+          <path d="M38 4L24 20" stroke="#0047FF" stroke-width="2.5" stroke-linecap="square"/>
+        </svg>
         <span>Reqo X</span>
       </a>
 
@@ -83,7 +93,7 @@
     </nav>
     <div class="mobile-sheet-footer">
       <a class="btn-pill" href="#contact">Get in touch</a>
-      <a class="mono-index" href="https://github.com/reqox" target="_blank" rel="noopener noreferrer">github.com/reqox</a>
+      <a class="mono-index" href="https://github.com/GaneshEiGo/reqox" target="_blank" rel="noopener noreferrer">github.com/GaneshEiGo/reqox</a>
     </div>
   </div>
 
@@ -116,10 +126,14 @@
           </div>
 
           <div class="hero-visual">
-            <div class="precision-stage" aria-label="Interactive Reqo X precision geometric grid">
+            <div class="precision-stage" aria-label="Interactive Reqo X precision instrument — move pointer or drag to calibrate">
+              <div class="precision-header mono-index">
+                <span class="precision-accent">RX / 01</span>
+                <span data-precision-angle>00.0°</span>
+              </div>
               <canvas class="precision-canvas" data-precision-canvas></canvas>
               <div class="precision-caption mono-index">
-                <span>RX / GRID</span>
+                <span>PRECISION GRID</span>
                 <span data-precision-coord>+0.00 / +0.00</span>
               </div>
             </div>
@@ -130,6 +144,7 @@
 
     <!-- ACT II: THE ELECTRIC BLUE BAND (#0047FF Full-Bleed) -->
     <section id="manifesto" class="band-electric" aria-labelledby="manifesto-heading">
+      <span class="band-electric-watermark" aria-hidden="true">RX</span>
       <div class="container">
         <div class="grid-12">
           <div class="manifesto-label mono-index" id="manifesto-heading">Manifesto</div>
@@ -140,6 +155,11 @@
             <p class="manifesto-sub">
               Most software treats accuracy as a statistical average. We treat it as an engineering invariant—designed for real-world operations where a single silent failure costs more than the work it saved.
             </p>
+            <ul class="manifesto-invariants mono-index" aria-label="Core engineering invariants">
+              <li>Fail-Closed Execution</li>
+              <li>Deterministic State</li>
+              <li>Full Trace Replay</li>
+            </ul>
           </div>
         </div>
       </div>
@@ -155,10 +175,14 @@
             <p class="section-desc">
               Four architectural disciplines that govern how every Reqo X system plans, verifies, and executes.
             </p>
+            <div class="craft-counter mono-index" aria-hidden="true">
+              <span>Inspecting</span>
+              <strong data-craft-active>I</strong>
+              <span>/ IV</span>
+            </div>
           </div>
 
           <div class="craft-list" role="region" aria-label="Reqo X engineering pillars">
-            <!-- Pillar 1 -->
             <div class="pillar-item" data-pillar-item data-open="true">
               <button class="pillar-trigger" type="button" aria-expanded="true" aria-controls="pillar-panel-1" id="pillar-btn-1" data-pillar-trigger>
                 <span class="pillar-index mono-index">I</span>
@@ -186,7 +210,6 @@
               </div>
             </div>
 
-            <!-- Pillar 2 -->
             <div class="pillar-item" data-pillar-item data-open="false">
               <button class="pillar-trigger" type="button" aria-expanded="false" aria-controls="pillar-panel-2" id="pillar-btn-2" data-pillar-trigger>
                 <span class="pillar-index mono-index">II</span>
@@ -214,7 +237,6 @@
               </div>
             </div>
 
-            <!-- Pillar 3 -->
             <div class="pillar-item" data-pillar-item data-open="false">
               <button class="pillar-trigger" type="button" aria-expanded="false" aria-controls="pillar-panel-3" id="pillar-btn-3" data-pillar-trigger>
                 <span class="pillar-index mono-index">III</span>
@@ -242,7 +264,6 @@
               </div>
             </div>
 
-            <!-- Pillar 4 -->
             <div class="pillar-item" data-pillar-item data-open="false">
               <button class="pillar-trigger" type="button" aria-expanded="false" aria-controls="pillar-panel-4" id="pillar-btn-4" data-pillar-trigger>
                 <span class="pillar-index mono-index">IV</span>
@@ -298,7 +319,7 @@
                 <span data-copy-label>Copy email</span>
               </button>
 
-              <a class="github-link" href="https://github.com/reqox" target="_blank" rel="noopener noreferrer">
+              <a class="github-link" href="https://github.com/GaneshEiGo/reqox" target="_blank" rel="noopener noreferrer">
                 <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
                   <path fill-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
                 </svg>
@@ -315,7 +336,7 @@
           <nav class="footer-legal" aria-label="Legal">
             <a href="privacy.html">Privacy Policy</a>
             <a href="terms.html">Terms of Use</a>
-            <a href="https://github.com/reqox" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://github.com/GaneshEiGo/reqox" target="_blank" rel="noopener noreferrer">GitHub</a>
           </nav>
         </footer>
       </div>
