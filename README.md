@@ -1,6 +1,6 @@
 # Reqo X Website (`reqox-site-pack`)
 
-Zero-dependency static HTML5, CSS3, and ES6 website for **Reqo X**, engineered for direct deployment to GitHub Pages (`https://reqox.github.io`).
+Zero-dependency static HTML5, CSS3, and ES6 website for **Reqo X**, engineered for direct deployment to GitHub Pages (`https://ganesheigo.github.io/reqox`).
 
 ## File Structure
 
@@ -30,7 +30,7 @@ Zero-dependency static HTML5, CSS3, and ES6 website for **Reqo X**, engineered f
 
 1. **Create your repository:** Create a public repository named `reqox.github.io` under `https://github.com/reqox`.
 2. **Upload the unzipped files:** Unzip `reqox-site-pack.zip` and drag all root files along with the `assets/` folder directly into the repository root, then commit to `main`.
-3. **Enable GitHub Pages:** Open **Settings → Pages**, set **Source** to **Deploy from a branch** (`main` / `/ (root)`), and save. Your site will publish at `https://reqox.github.io/`.
+3. **Enable GitHub Pages:** Open **Settings → Pages**, set **Source** to **Deploy from a branch** (`main` / `/ (root)`), and save. Your site will publish at `https://ganesheigo.github.io/reqox/`.
 
 ## Quick Customization
 

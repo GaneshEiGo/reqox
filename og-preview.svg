@@ -34,6 +34,6 @@
     <circle cx="0" cy="0" r="5" fill="#0047FF"/>
   </g>
   <!-- Footer technical index -->
-  <text x="88" y="582" fill="#5C5C66" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15" letter-spacing="0.6">REQOX.GITHUB.IO</text>
+  <text x="88" y="582" fill="#5C5C66" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15" letter-spacing="0.6">GANESHEIGO.GITHUB.IO/REQOX</text>
   <text x="1112" y="582" text-anchor="end" fill="#5C5C66" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15" letter-spacing="0.6">ARTIFICIAL INTELLIGENCE &amp; SOFTWARE</text>
 </svg>
